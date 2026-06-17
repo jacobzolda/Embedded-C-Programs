@@ -21,4 +21,4 @@ gcc lab4-fibonacci-library/mymath.c lab4-fibonacci-library/test.c -o fibs && ./f
 ```
 
 ---
-*Completed as coursework for ECEC-201 at Drexel University; shared for portfolio purposes. Lab handout docs/screenshots have been removed. Three other labs from this course were left unfinished (or depended on a missing helper file) in my files and are intentionally not included. Note: `mymath.c` here was reconstructed from a working copy of `compute_fibs` that had been accidentally appended to the bottom of `test.c` instead of saved to `mymath.c` — the logic is unchanged, only its location was fixed.*
+*Completed as coursework for ECEC-201 at Drexel University; shared for portfolio purposes. Lab handout docs/screenshots have been removed. Note: `mymath.c` here was reconstructed from a working copy of `compute_fibs` that had been accidentally appended to the bottom of `test.c` instead of saved to `mymath.c` — the logic is unchanged, only its location was fixed.*
